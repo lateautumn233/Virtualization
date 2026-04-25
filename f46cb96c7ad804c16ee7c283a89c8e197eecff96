@@ -16,6 +16,23 @@
       "message": "Stop and live",
       "revId": "f46cb96c7ad804c16ee7c283a89c8e197eecff96",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "89fbfcaa_553be26d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4800524
+      },
+      "writtenOn": "2026-04-25T06:46:37Z",
+      "side": 1,
+      "message": "Reset",
+      "revId": "f46cb96c7ad804c16ee7c283a89c8e197eecff96",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
