@@ -33,6 +33,23 @@
       "message": "This looks right, but submitting here would not effect the main branch.\n\nLet me cherry-pick to internal main branch.",
       "revId": "011cade04c797a969264ddcd46dcf0f6a07d4ea3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8812c17_0f16fa25",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019013
+      },
+      "writtenOn": "2026-07-29T02:27:49Z",
+      "side": 1,
+      "message": "Cherry-picked your change to internal main branch under your name. You can abandon this.",
+      "revId": "011cade04c797a969264ddcd46dcf0f6a07d4ea3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
